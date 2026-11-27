@@ -1,2 +1,2 @@
 install:
-  - ./gradlew build publishToMavenLocal -x :wumpook-api:publish
+  - ./gradlew -Pjitpack=true build publishToMavenLocal

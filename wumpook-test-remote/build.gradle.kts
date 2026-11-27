@@ -11,7 +11,7 @@ repositories {
 
 dependencies {
     implementation(kotlin("stdlib"))
-    implementation("com.github.thebjoredcraft.wumpook:wumpook-api:v1.0.0")
+    implementation("com.github.TheBjoRedCraft:wumpook:1.0.2")
     implementation("ch.qos.logback:logback-classic:1.5.38")
 }
 

@@ -1,3 +1,6 @@
 include("wumpook-api")
 include("wumpook-test")
-include("wumpook-test-remote")
+
+if (!providers.gradleProperty("jitpack").isPresent) {
+    include(":wumpook-test-remote")
+}
