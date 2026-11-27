@@ -16,7 +16,10 @@ class DiscordClient(
             url { parameters.append("with_components", "true") }
             accept(ContentType.Application.Json)
             contentType(ContentType.Application.Json)
-            header("User-Agent", "Mozilla/5.0 (X11; U; Linux i686) Gecko/20071127 Firefox/2.0.0.11")
+            header(
+                "User-Agent",
+                "Mozilla/5.0 (X11; U; Linux i686) wumpook/20071127 Firefox/2.0.0.11"
+            )
             setBody(json)
         }
 
