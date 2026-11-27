@@ -1,2 +1,2 @@
-include("surf-discord-webhook-api-api")
-include("surf-discord-webhook-api-test")
+include("wumpook-api")
+include("wumpook-test")
