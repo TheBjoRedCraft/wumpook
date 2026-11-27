@@ -23,9 +23,10 @@ class DiscordClient(
         return response.status.isSuccess()
     }
 
-    suspend fun sendComponents(block: dev.thebjoredcraft.wumpook.api.components.builder.MessageBuilder.() -> Unit) {
+    suspend fun sendComponents(block: MessageBuilder.() -> Unit) {
         sendJson(
-            _root_ide_package_.dev.thebjoredcraft.wumpook.api.components.builder.MessageBuilder().apply(block).build().toString())
+            MessageBuilder().apply(block).build().toString()
+        )
     }
 
     override fun close() {

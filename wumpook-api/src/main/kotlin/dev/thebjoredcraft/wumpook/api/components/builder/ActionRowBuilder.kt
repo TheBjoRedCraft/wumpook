@@ -10,19 +10,19 @@ import dev.thebjoredcraft.wumpook.api.components.util.putDefaultValues
 import dev.thebjoredcraft.wumpook.api.components.util.putId
 import kotlinx.serialization.json.*
 
-@dev.thebjoredcraft.wumpook.api.components.DiscordComponentsPart
+@DiscordComponentsPart
 class ActionRowBuilder internal constructor() {
     private val components = mutableListOf<JsonObject>()
 
     fun button(
         customId: String,
         label: String? = null,
-        style: dev.thebjoredcraft.wumpook.api.components.addition.ButtonStyle = _root_ide_package_.dev.thebjoredcraft.wumpook.api.components.addition.ButtonStyle.SECONDARY,
-        emoji: dev.thebjoredcraft.wumpook.api.components.addition.Emoji? = null,
+        style: ButtonStyle = ButtonStyle.SECONDARY,
+        emoji: Emoji? = null,
         disabled: Boolean = false,
         id: Int? = null
     ) {
-        require(style != _root_ide_package_.dev.thebjoredcraft.wumpook.api.components.addition.ButtonStyle.LINK && style != _root_ide_package_.dev.thebjoredcraft.wumpook.api.components.addition.ButtonStyle.PREMIUM) {
+        require(style != ButtonStyle.LINK && style != ButtonStyle.PREMIUM) {
             "Use linkButton() or premiumButton() for LINK/PREMIUM types"
         }
         components += buildButton(
