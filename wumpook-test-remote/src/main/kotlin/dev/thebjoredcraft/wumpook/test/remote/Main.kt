@@ -1,4 +1,4 @@
-package dev.thebjoredcraft.wumpook.test
+package dev.thebjoredcraft.wumpook.test.remote
 
 import dev.thebjoredcraft.wumpook.api.DiscordClient
 
